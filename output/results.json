@@ -1,0 +1,491 @@
+[
+    {
+        "invoiceType": "TAX INVOICE",
+        "customerName": "Hemanth",
+        "sellerName": "RAJIDI RETAIL PRIVATE LIMITED",
+        "customerGSTIN": "Unregistered",
+        "sellerGSTIN": "36AAKCR9553N1ZH",
+        "customerAddress": "202, Kasa Towers And Kasa Developers \nKistareddypet G7VV+2FX, Kistareddypet, \nHyderabad, Telangana 502319, India",
+        "fssaiNumber": "13625026000441",
+        "orderId": "226128528901499",
+        "sellerAddress": "First Floor,H.no -15-100071,plot no -5,sy .no \n-898/D1,941/A1&944/A,AMR complex,Green \nMeadows,uskebavi Hamlet, Ameenpur village,\nPatancheru mandal ,sanga Reddy district , \nTelangana - 502032",
+        "documentType": "INV",
+        "sellerState": "Telangana",
+        "invoiceNumber": "251231IM00005044",
+        "placeOfSupply": "Telangana",
+        "invoiceDate": "31-12-2025",
+        "invoiceCategory": "B2C",
+        "lineItems": [
+            {
+                "descriptionOfGoods": "Bevzilla 20 Assorted Instant Coffee Powder Sachets",
+                "quantity": 1,
+                "uqc": "NOS",
+                "hsnSacCode": "21011110",
+                "taxableValue": 85.71,
+                "discountExcludingTaxes": 7.62,
+                "netTaxableValue": 78.1,
+                "cgstPercentage": 2.5,
+                "cgstAmount": 1.95,
+                "sgstPercentage": 2.5,
+                "sgstAmount": 1.95,
+                "cessPercentage": 0.0,
+                "cessAmount": 0.0,
+                "additionalCessAmount": 0.0,
+                "totalAmount": 82.0,
+                "itemTotalAmount": 82
+            },
+            {
+                "descriptionOfGoods": "Heritage Fresh Paneer",
+                "quantity": 1,
+                "uqc": "NOS",
+                "hsnSacCode": "21069099",
+                "taxableValue": 115.0,
+                "discountExcludingTaxes": 12.0,
+                "netTaxableValue": 103.0,
+                "cgstPercentage": 0.0,
+                "cgstAmount": 0.0,
+                "sgstPercentage": 0.0,
+                "sgstAmount": 0.0,
+                "cessPercentage": 0.0,
+                "cessAmount": 0.0,
+                "additionalCessAmount": 0.0,
+                "totalAmount": 103.0,
+                "itemTotalAmount": 103
+            },
+            {
+                "descriptionOfGoods": "NOICE Fresh Malai Paneer (Handmade Daily)",
+                "quantity": 1,
+                "uqc": "NOS",
+                "hsnSacCode": "04069000",
+                "taxableValue": 130.0,
+                "discountExcludingTaxes": 75.0,
+                "netTaxableValue": 55.0,
+                "cgstPercentage": 0.0,
+                "cgstAmount": 0.0,
+                "sgstPercentage": 0.0,
+                "sgstAmount": 0.0,
+                "cessPercentage": 0.0,
+                "cessAmount": 0.0,
+                "additionalCessAmount": 0.0,
+                "totalAmount": 55.0,
+                "itemTotalAmount": 55
+            }
+        ],
+        "totalInvoiceValue": 240.0,
+        "totalAmountInWords": "Two Hundred Forty Rupees Only"
+    },
+    {
+        "invoice_type": "Tax Invoice",
+        "irn": "b5e73d79a53b32df530b6df09e696032223415267ca8ae3acc541ed45e2c8900",
+        "acknowledgement_number": "182519728250695",
+        "acknowledgement_date": "24-Jul-25",
+        "invoice_number": "KMS/25-26/080",
+        "invoice_date": "24-Jul-25",
+        "buyer_order_number": "PO11252601279",
+        "buyer_order_date": "23-Jul-25",
+        "delivery_note_number": "KMS/25-26/080",
+        "delivery_note_date": "24-Jul-25",
+        "dispatch_document_number": "KMS/25-26/080",
+        "dispatched_through": "TRANSPORT",
+        "dispatch_date": "24-Jul-25",
+        "destination": "Banka, Bihar",
+        "terms_of_delivery": null,
+        "mode_terms_of_payment": null,
+        "other_references": null,
+        "seller": {
+            "name": "Kansal Medical Systems Private Limited",
+            "address": "1st Floor, Ganpati Tower, Behind Vishal Mega Mart, Near Vaishali Furniture, Ashok Vihar Colony, Pandari-492001, Raipur ( C.G. )",
+            "state_name": "Chhattisgarh",
+            "state_code": "22",
+            "gstin": "22AAHCK0312R1ZL",
+            "email": "kansalmedsys@gmail.com",
+            "other_license_details": "DL-CG-RZ2-33490"
+        },
+        "consignee": {
+            "name": "Nephro Care Health Services Private Limited",
+            "address": "NephroPlus at Sadar Hospital, Banka, behind of labour ward, Banka, Bihar-813102",
+            "phone": "8674875866",
+            "state_name": "Bihar",
+            "state_code": "10"
+        },
+        "buyer": {
+            "name": "Nephro Care Health Services Private Limited",
+            "address": "Rahmani Medical Centre Private Limited, NH 28A Bariyarpar, Motihari, Purbi Champaran, Bihar-845401",
+            "state_name": "Bihar",
+            "state_code": "10",
+            "gstin": "10AADCN1504A1ZM"
+        },
+        "items": [
+            {
+                "s_no": "1",
+                "description": "Wheel Chair Collapsible",
+                "hsn_sac": "87142090",
+                "quantity": "1.00",
+                "unit": "PCS",
+                "rate": "4250.00",
+                "item_amount": "4250.00",
+                "taxable_value": "4250.00",
+                "igst_rate": "5%",
+                "igst_amount": "212.50"
+            },
+            {
+                "s_no": "2",
+                "description": "Stretcher on Trolley",
+                "hsn_sac": "94029010",
+                "quantity": "1.00",
+                "unit": "PCS",
+                "rate": "4491.00",
+                "item_amount": "4491.00",
+                "taxable_value": "4491.00",
+                "igst_rate": "18%",
+                "igst_amount": "808.38"
+            },
+            {
+                "s_no": null,
+                "description": "Freight Outward-18",
+                "hsn_sac": "996519",
+                "quantity": null,
+                "unit": null,
+                "rate": null,
+                "item_amount": "1800.00",
+                "taxable_value": "1800.00",
+                "igst_rate": "18%",
+                "igst_amount": "324.00"
+            }
+        ],
+        "summary": {
+            "total_quantity": "2.00",
+            "total_items_amount": "8741.00",
+            "total_taxable_value": "10541.00",
+            "total_igst_amount": "1344.88",
+            "freight_outward_amount": "1800.00",
+            "round_off": "0.12",
+            "total_amount": "11886.00"
+        },
+        "amount_in_words": "INR Eleven Thousand Eight Hundred Eighty Six Only",
+        "tax_amount_in_words": "INR One Thousand Three Hundred Forty Four and Eighty Eight paise Only",
+        "bank_details": {
+            "bank_name": "HDFC BANK",
+            "account_number": "50200032251103",
+            "branch_name": "Devendra Nagar, C.G.",
+            "ifsc_code": "HDFC0000152"
+        }
+    },
+    [
+        {
+            "invoice_number": "C375080T25114249",
+            "invoice_date": "08-Dec-2025",
+            "order_id": "1547820426",
+            "seller_name": "Zomato Hyperpure Private Limited",
+            "seller_address": "ZHPL - SS Hyderabad Ramachandrapuram ES114 House-Number 15-59/8/108 Green Meadows Iskabavi Beeramguda Hyderabad,Telangana.- 502319,,Hyderabad,502319",
+            "seller_gstin": "36AAACZ8867B1Z1",
+            "seller_fssai_license_number": "10020064002537",
+            "seller_cin": "U74900DL2015PTC286208",
+            "seller_pan": "AAACZ8867B",
+            "buyer_name": "Hemanth Padala",
+            "buyer_address": "Hemanth Padala, Flat No : 202, Plot No : 22, KASA Towers Durganagar, Kristareddypet,Kistareddypet, Hyderabad",
+            "buyer_pincode": "502319",
+            "buyer_state": "Telangana",
+            "place_of_supply": "Telangana",
+            "items": [
+                {
+                    "item_description": "Motichoor Laddu by Lal(Box)",
+                    "hsn_code": "21069099",
+                    "upc": "8906020491656",
+                    "mrp": 125.0,
+                    "discount": 0.0,
+                    "quantity": 1,
+                    "taxable_value": 119.05,
+                    "cgst_percentage": 2.5,
+                    "cgst_amount": 2.98,
+                    "sgst_percentage": 2.5,
+                    "sgst_amount": 2.98,
+                    "cess_percentage": 0.0,
+                    "additional_cess_value": 0.0,
+                    "total": 125.0
+                }
+            ],
+            "total_amount_words": "One Hundred And Twenty-Five Rupees And Zero Paisa Only",
+            "total_amount": 125.0,
+            "reverse_charge_applicable": "No"
+        },
+        {
+            "invoice_number": "C56626T250180082",
+            "invoice_date": "08-Dec-2025",
+            "order_id": "1547820426",
+            "seller_name": "BLINK COMMERCE PRIVATE LIMITED",
+            "seller_address": "BCPL - Hyderabad Ramachandrapuram ES114 House-Number 15-59/8/108 Green Meadows Iskabavi Beeramguda Hyderabad,Telangana.- 502319 Hyderabad 502319",
+            "seller_gstin": "36AAFCG9846E2ZB",
+            "seller_fssai_license_number": "10018064001545",
+            "seller_cin": "U74140HR2015FTC055568",
+            "seller_pan": "AAFCG9846E",
+            "buyer_name": "Hemanth Padala",
+            "buyer_address": "Hemanth Padala, Flat No : 202, Plot No : 22, KASA Towers Durganagar, Kristareddypet,Kistareddypet, Hyderabad",
+            "buyer_pincode": "502319",
+            "buyer_state": "Telangana",
+            "place_of_supply": "Telangana",
+            "items": [
+                {
+                    "item_description": "Kaju Katli by GO DESi(Box)",
+                    "hsn_code": "21069099",
+                    "upc": "8906108893778",
+                    "mrp": 235.0,
+                    "discount": 37.0,
+                    "quantity": 1,
+                    "taxable_value": 188.57,
+                    "cgst_percentage": 2.5,
+                    "cgst_amount": 4.71,
+                    "sgst_percentage": 2.5,
+                    "sgst_amount": 4.71,
+                    "cess_percentage": 0.0,
+                    "additional_cess_value": 0.0,
+                    "total": 198.0
+                }
+            ],
+            "total_amount_words": "One Hundred And Ninety-Eight Rupees And Zero Paisa Only",
+            "total_amount": 198.0,
+            "reverse_charge_applicable": "No"
+        }
+    ],
+    {
+        "invoice_number": "INV-117",
+        "invoice_date": "01 Feb 2024",
+        "due_date": "29 Jan 2024",
+        "seller_details": {
+            "name": "UNCUE DERMACARE PRIVATE LIMITED",
+            "gstin": "23AADCU2395N1ZY",
+            "address": "C/o KARUNA GUPTA KURELE, 1st Floor S.P Bungalow Ke Pichhe, Shoagpur Shahdol, Shahdol Shahdol, MADHYA PRADESH, 484001",
+            "mobile": "+91 8585960963",
+            "email": "ruhi@dermaq.in"
+        },
+        "customer_details": {
+            "name": "Naman",
+            "place_of_supply": "23-MADHYA PRADESH"
+        },
+        "items": [
+            {
+                "item": "Kera M 5% Solution",
+                "rate_per_item": 492.86,
+                "quantity": 1,
+                "taxable_value": 492.86,
+                "tax_amount": 59.14,
+                "amount": 552.0
+            },
+            {
+                "item": "Arachitol Nano (60k) 4*5ml",
+                "rate_per_item": 299.58,
+                "quantity": 3,
+                "taxable_value": 898.73,
+                "tax_amount": 107.85,
+                "amount": 1006.58
+            },
+            {
+                "item": "Neurobion Forte - 30 tablets",
+                "rate_per_item": 30.58,
+                "quantity": 3,
+                "taxable_value": 91.73,
+                "tax_amount": 16.51,
+                "amount": 108.24
+            }
+        ],
+        "summary": {
+            "taxable_amount": 1483.32,
+            "cgst_6_percent": 83.5,
+            "sgst_6_percent": 83.5,
+            "cgst_9_percent": 8.26,
+            "sgst_9_percent": 8.26,
+            "round_off": 0.18,
+            "total_amount": 1667.0,
+            "total_discount": 290.02,
+            "total_items": 3,
+            "total_quantity": 7.0,
+            "total_amount_in_words": "INR One Thousand, Six Hundred And Sixty-Seven Rupees Only.",
+            "amount_paid": null
+        },
+        "bank_details": {
+            "bank": "Kotak Mahindra Bank",
+            "account_number": "1146860541",
+            "ifsc_code": "kkbk0000725",
+            "branch": "PUNE - CHINCHWAD"
+        }
+    },
+    {
+        "invoice_number": "XIPB-51163",
+        "invoice_date": "31.03.2025",
+        "order_number": "407-5197552-2567522",
+        "order_date": "31.03.2025",
+        "total_amount": 245.0,
+        "amount_in_words": "Two Hundred Forty-five only",
+        "seller_details": {
+            "name": "WISELIFE WELLNESS INDIA PRIVATE LIMITED",
+            "address": "Plot No 03 , Basement Behrampur Road , Sector 34, Landmark : Near Axis Bank ATM District Gurgaon, Haryana, 122004",
+            "pan_no": "AADCW2090C",
+            "gst_registration_no": "06AADCW2090C1ZN"
+        },
+        "billing_address": {
+            "name": "Shivangi",
+            "address": "Narmada, SRM University AP, Mangalagiri, Amaravathi MANGALAGIRI, ANDHRA PRADESH, 522502",
+            "state_ut_code": "37"
+        },
+        "shipping_address": {
+            "name": "Shivangi Shivangi",
+            "address": "Narmada, SRM University AP, Mangalagiri, Amaravathi MANGALAGIRI, ANDHRA PRADESH, 522502",
+            "state_ut_code": "37"
+        },
+        "place_of_supply": "ANDHRA PRADESH",
+        "place_of_delivery": "ANDHRA PRADESH",
+        "items": [
+            {
+                "sl_no": 1,
+                "description": "WiseLife Organics Starry Night Scented Candle | Smokeless Premium Soy Wax, Cotton Wick and Premium Glass Jar | Aromatherapy, Home Decor, Luxury Gift | Burn Time Upto 18 Hours | 80 Grams Wax | B09HSGWG18 ( WLO-SC-SN01A )",
+                "hsn": "34060010",
+                "unit_price": 218.75,
+                "discount": 0.0,
+                "quantity": 1,
+                "net_amount": 218.75,
+                "tax_rate": "12%",
+                "tax_type": "IGST",
+                "tax_amount": 26.25,
+                "total_amount": 245.0
+            },
+            {
+                "sl_no": null,
+                "description": "Shipping Charges",
+                "hsn": null,
+                "unit_price": 35.71,
+                "discount": -35.71,
+                "quantity": 1,
+                "net_amount": 0.0,
+                "tax_rate": "12%",
+                "tax_type": "IGST",
+                "tax_amount": 0.0,
+                "total_amount": 0.0
+            }
+        ],
+        "tax_summary": {
+            "total_tax_amount": 26.25
+        },
+        "payment_details": {
+            "mode_of_payment": "UPI",
+            "transaction_id": "TQhuNrMQ5vd4QXNS3Lflys2LXWjn6TCA2Ie",
+            "date_time": "31/03/2025, 19:24:08 hrs"
+        },
+        "reverse_charge_applicable": "No"
+    },
+    [
+        {
+            "invoice_type": "Tax Invoice",
+            "seller_name": "Rebel Foods Private Limited",
+            "restaurant_name": "LunchBox - Meals and Thalis",
+            "seller_address": "16, Vandalur Kelambakkam Main Road, Melakottaiyur Village, Tambaram, Chennai",
+            "seller_gstin": "33AABCF5718Q1ZB",
+            "seller_fssai": "12420008000155",
+            "invoice_number": "25DP9FCC00001141",
+            "invoice_date": "02/08/2025",
+            "customer_name": "Sai",
+            "delivery_address": "G-01, Tower 43, Uni Homes Phase 1 , 600127",
+            "place_of_supply": "Tamil Nadu(33)",
+            "hsn_code": "996331",
+            "service_description": "Restaurant Service",
+            "order_id": "7127787656",
+            "order_date": "2025-08-02",
+            "line_items": [
+                {
+                    "description": "3 x Chapati Tub (6 pcs)",
+                    "gross_value": 315.0,
+                    "discount": 63.0,
+                    "net_value": 252.0,
+                    "cgst_rate": "2.5%",
+                    "cgst_amount": 6.3,
+                    "sgst_rate": "2.5%",
+                    "sgst_amount": 6.3,
+                    "total_item_amount": 264.6
+                },
+                {
+                    "description": "Restaurant Packaging Charge",
+                    "gross_value": 29.0,
+                    "discount": 0.0,
+                    "net_value": 29.0,
+                    "cgst_rate": "2.5%",
+                    "cgst_amount": 0.725,
+                    "sgst_rate": "2.5%",
+                    "sgst_amount": 0.725,
+                    "total_item_amount": 30.45
+                }
+            ],
+            "subtotal_gross_value": null,
+            "subtotal_discount": null,
+            "subtotal_net_value": 281.0,
+            "subtotal_taxable_amount": null,
+            "subtotal_cgst_amount": 7.025,
+            "subtotal_sgst_amount": 7.025,
+            "total_amount": 295.05,
+            "amount_in_words": "Two Hundred Ninety Five Rupees And Five Paisa Only",
+            "total_amount_description": null,
+            "reverse_charge_applicable": "No",
+            "invoice_issuer_name": "ETERNAL LIMITED (FORMERLY KNOWN AS ZOMATO LIMITED)",
+            "invoice_issuer_pan": "AADCD4946L",
+            "invoice_issuer_cin": "L93030DL2010PLC198141",
+            "invoice_issuer_gstin": "33AADCD4946L1ZH",
+            "invoice_issuer_fssai": "10019064001810",
+            "seller_pan": null,
+            "seller_state": null,
+            "seller_cin": null,
+            "seller_email": null,
+            "customer_gstin": null,
+            "communication_address": null
+        },
+        {
+            "invoice_type": "Tax Invoice",
+            "seller_name": "ETERNAL LIMITED (FORMERLY KNOWN AS ZOMATO LIMITED)",
+            "restaurant_name": null,
+            "seller_address": "Tower 1/Block 1, Prestige Zackria Metropolitian, R.S. No. 27/6 & 31/1, Block No. 04 & 05, Nungambakkam Village, Egmore, Nungambakam Taluk, Chennai - 600035",
+            "seller_gstin": "33AADCD4946L1ZH",
+            "seller_fssai": null,
+            "invoice_number": "Z26TNOT008613751",
+            "invoice_date": "2025-08-02",
+            "customer_name": "Sai",
+            "delivery_address": "G-01, Tower 43, Uni Homes Phase 1 , 600127",
+            "place_of_supply": "Tamil Nadu(33)",
+            "hsn_code": "999799",
+            "service_description": "Other Services N.E.C",
+            "order_id": "7127787656",
+            "order_date": "2025-08-02",
+            "line_items": [
+                {
+                    "description": "Platform fee",
+                    "gross_value": null,
+                    "discount": null,
+                    "net_value": null,
+                    "taxable_amount": 10.0,
+                    "cgst_rate": null,
+                    "cgst_amount": 0.9,
+                    "sgst_rate": null,
+                    "sgst_amount": 0.9,
+                    "total_item_amount": 11.8
+                }
+            ],
+            "subtotal_gross_value": null,
+            "subtotal_discount": null,
+            "subtotal_net_value": null,
+            "subtotal_taxable_amount": 10.0,
+            "subtotal_cgst_amount": 0.9,
+            "subtotal_sgst_amount": 0.9,
+            "total_amount": 11.8,
+            "amount_in_words": null,
+            "total_amount_description": "Amount of \u20b911.8 settled through digital mode/payment received against Order id (7127787656) dated (2025-08-02)",
+            "reverse_charge_applicable": "No",
+            "invoice_issuer_name": null,
+            "invoice_issuer_pan": null,
+            "invoice_issuer_cin": null,
+            "invoice_issuer_gstin": null,
+            "invoice_issuer_fssai": null,
+            "seller_pan": "AADCD4946L",
+            "seller_state": "Tamil Nadu",
+            "seller_cin": "L93030DL2010PLC198141",
+            "seller_email": "order@zomato.com",
+            "customer_gstin": "UNREGISTERED",
+            "communication_address": "Pioneer Square, Ground Floor, Golf Course Extension, Gurugram, Haryana, 122102"
+        }
+    ]
+]
